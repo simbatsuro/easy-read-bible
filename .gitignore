@@ -1,0 +1,5 @@
+!build/.gitkeep
+!source/usfm/README.md
+__pycache__/
+*.pyc
+.venv/

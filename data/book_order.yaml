@@ -1,0 +1,272 @@
+# Print order and dates. Exported from sfm_to_pdf.py (BOOK_ORDER).
+# NOTE: the PDF script still reads its own built-in copy until the migration
+# step in docs/ARCHITECTURE.md; edit here once core/build.py loads this file.
+- period: Monarchic period (1000–587 BCE)
+- code: AMO
+  name: Amos
+  scholarly_date: late 8th–early 7th c. BCE
+  traditional_date: ca. 750 B.C.
+- code: ISA
+  name: Isaiah
+  scholarly_date: 8th–5th c. BCE
+  traditional_date: 700–681 B.C.
+- code: HOS
+  name: Hosea
+  scholarly_date: late 8th–early 7th c. BCE
+  traditional_date: 750–710 B.C.
+- code: MIC
+  name: Micah
+  scholarly_date: late 8th–early 7th c. BCE
+  traditional_date: 735–710 B.C.
+- code: NAM
+  name: Nahum
+  scholarly_date: 7th c. BCE
+  traditional_date: ca. 650 B.C.
+- code: ZEP
+  name: Zephaniah
+  scholarly_date: 7th c. BCE
+  traditional_date: 635–625 B.C.
+- code: HAB
+  name: Habakkuk
+  scholarly_date: 7th c. BCE
+  traditional_date: 615–605 B.C.
+- code: JOS
+  name: Joshua
+  scholarly_date: 7th–6th c. BCE
+  traditional_date: 1405–1385 B.C.
+- code: JDG
+  name: Judges
+  scholarly_date: 7th–6th c. BCE
+  traditional_date: ca. 1043 B.C.
+- code: 1SA
+  name: 1 Samuel
+  scholarly_date: 7th–6th c. BCE
+  traditional_date: 931–722 B.C.
+- code: 2SA
+  name: 2 Samuel
+  scholarly_date: 7th–6th c. BCE
+  traditional_date: 931–722 B.C.
+- code: 1KI
+  name: 1 Kings
+  scholarly_date: 7th–6th c. BCE
+  traditional_date: 561–538 B.C.
+- code: 2KI
+  name: 2 Kings
+  scholarly_date: 7th–6th c. BCE
+  traditional_date: 561–538 B.C.
+- code: DEU
+  name: Deuteronomy
+  scholarly_date: 7th–5th c. BCE
+  traditional_date: 1445–1405 B.C.
+- period: Exilic period (586–539 BCE)
+- code: OBA
+  name: Obadiah
+  scholarly_date: c. 586 BCE
+  traditional_date: 850–840 B.C.
+- code: LAM
+  name: Lamentations
+  scholarly_date: after 586 BCE
+  traditional_date: 586 B.C.
+- code: JER
+  name: Jeremiah
+  scholarly_date: late 7th–early 6th c. BCE
+  traditional_date: 586–570 B.C.
+- code: EZK
+  name: Ezekiel
+  scholarly_date: 592–571 BCE
+  traditional_date: 590–570 B.C.
+- period: Post-exilic, Persian period (538–332 BCE)
+- code: GEN
+  name: Genesis
+  scholarly_date: post-exilic; by c. 250 BCE
+  traditional_date: 1445–1405 B.C.
+- code: EXO
+  name: Exodus
+  scholarly_date: post-exilic; by c. 250 BCE
+  traditional_date: 1445–1405 B.C.
+- code: LEV
+  name: Leviticus
+  scholarly_date: exilic/post-exilic
+  traditional_date: 1445–1405 B.C.
+- code: NUM
+  name: Numbers
+  scholarly_date: post-exilic; by c. 250 BCE
+  traditional_date: 1445–1405 B.C.
+- code: HAG
+  name: Haggai
+  scholarly_date: 520 BCE
+  traditional_date: ca. 520 B.C.
+- code: ZEC
+  name: Zechariah
+  scholarly_date: late 6th–3rd c. BCE
+  traditional_date: 480–470 B.C.
+- code: MAL
+  name: Malachi
+  scholarly_date: 5th c. BCE
+  traditional_date: 433–424 B.C.
+- code: JOL
+  name: Joel
+  scholarly_date: 450–350 BCE
+  traditional_date: 835–796 B.C.
+- code: 1CH
+  name: 1 Chronicles
+  scholarly_date: 350–300 BCE
+  traditional_date: 450–430 B.C.
+- code: 2CH
+  name: 2 Chronicles
+  scholarly_date: 350–300 BCE
+  traditional_date: 450–430 B.C.
+- code: EZR
+  name: Ezra
+  scholarly_date: 5th–3rd c. BCE
+  traditional_date: 457–444 B.C.
+- code: NEH
+  name: Nehemiah
+  scholarly_date: 5th–3rd c. BCE
+  traditional_date: 424–400 B.C.
+- code: RUT
+  name: Ruth
+  scholarly_date: Persian period
+  traditional_date: ca. 1030–1010 B.C.
+- period: Post-exilic, Hellenistic period (331–164 BCE)
+- code: JOB
+  name: Job
+  scholarly_date: 6th–4th c. BCE
+  traditional_date: Unknown
+- code: ECC
+  name: Ecclesiastes
+  scholarly_date: 450–180 BCE
+  traditional_date: 940–931 B.C.
+- code: PRO
+  name: Proverbs
+  scholarly_date: cannot be dated as a whole
+  traditional_date: ca. 971–686 B.C.
+- code: SNG
+  name: Song of Solomon
+  scholarly_date: after the 6th c. BCE
+  traditional_date: 971–965 B.C.
+- code: JON
+  name: Jonah
+  scholarly_date: Persian or Hellenistic
+  traditional_date: ca. 775 B.C.
+- code: PSA
+  name: Psalms
+  scholarly_date: pre-exilic to Hellenistic
+  traditional_date: 1410–450 B.C.
+- code: EST
+  name: Esther
+  scholarly_date: 3rd–4th c. BCE
+  traditional_date: 450–331 B.C.
+- code: DAN
+  name: Daniel
+  scholarly_date: 168–164 BCE
+  traditional_date: 536–530 B.C.
+- period: Roman period (after 63 BCE)
+- code: GAL
+  name: Galatians
+  scholarly_date: c. 48 or 55 CE
+  traditional_date: A.D. 49–50
+- code: 1TH
+  name: 1 Thessalonians
+  scholarly_date: c. 51 CE
+  traditional_date: A.D. 51
+- code: 2TH
+  name: 2 Thessalonians
+  scholarly_date: c. 51 CE or after 70 CE
+  traditional_date: A.D. 51–52
+- code: 1CO
+  name: 1 Corinthians
+  scholarly_date: c. 53–57 CE
+  traditional_date: A.D. 55
+- code: PHP
+  name: Philippians
+  scholarly_date: c. 54–55 CE
+  traditional_date: A.D. 60–62
+- code: PHM
+  name: Philemon
+  scholarly_date: c. 54–55 CE
+  traditional_date: A.D. 60–62
+- code: 2CO
+  name: 2 Corinthians
+  scholarly_date: c. 55–58 CE
+  traditional_date: A.D. 55–56
+- code: ROM
+  name: Romans
+  scholarly_date: c. 57–58 CE
+  traditional_date: A.D. 56
+- code: COL
+  name: Colossians
+  scholarly_date: c. 62 CE or after 70 CE
+  traditional_date: A.D. 60–62
+- code: MRK
+  name: Mark
+  scholarly_date: c. 65–73 CE
+  traditional_date: A.D. 50–60
+- code: JAS
+  name: James
+  scholarly_date: c. 65–85 CE
+  traditional_date: A.D. 44–49
+- code: 1PE
+  name: 1 Peter
+  scholarly_date: c. 75–90 CE
+  traditional_date: A.D. 64–65
+- code: MAT
+  name: Matthew
+  scholarly_date: c. 80–90 CE
+  traditional_date: A.D. 50–60
+- code: LUK
+  name: Luke
+  scholarly_date: c. 80–90 CE
+  traditional_date: A.D. 60–61
+- code: ACT
+  name: Acts
+  scholarly_date: c. 80–90 CE
+  traditional_date: A.D. 62
+- code: EPH
+  name: Ephesians
+  scholarly_date: c. 80–90 CE
+  traditional_date: A.D. 60–62
+- code: HEB
+  name: Hebrews
+  scholarly_date: c. 80–90 CE
+  traditional_date: A.D. 67–69
+- code: JHN
+  name: John
+  scholarly_date: c. 90–100 CE
+  traditional_date: A.D. 80–90
+- code: 1JN
+  name: 1 John
+  scholarly_date: c. 90–110 CE
+  traditional_date: A.D. 90–95
+- code: 2JN
+  name: 2 John
+  scholarly_date: c. 90–110 CE
+  traditional_date: A.D. 90–95
+- code: 3JN
+  name: 3 John
+  scholarly_date: c. 90–110 CE
+  traditional_date: A.D. 90–95
+- code: REV
+  name: Revelation
+  scholarly_date: c. 95 CE
+  traditional_date: A.D. 94–96
+- code: 1TI
+  name: 1 Timothy
+  scholarly_date: c. 100 CE
+  traditional_date: A.D. 62–64
+- code: 2TI
+  name: 2 Timothy
+  scholarly_date: c. 100 CE
+  traditional_date: A.D. 66–67
+- code: TIT
+  name: Titus
+  scholarly_date: c. 100 CE
+  traditional_date: A.D. 62–64
+- code: JUD
+  name: Jude
+  scholarly_date: uncertain; before 2 Peter
+  traditional_date: A.D. 68–70
+- code: 2PE
+  name: 2 Peter
+  scholarly_date: c. 110 CE
+  traditional_date: A.D. 67–68

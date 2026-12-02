@@ -1,0 +1,336 @@
+# Scholarly dating notes, summarised from the Wikipedia article 'Dating the Bible'
+# (CC BY-SA 4.0): https://en.wikipedia.org/wiki/Dating_the_Bible
+AMO:
+  scholarly_date: late 8th-early 7th c. BCE
+  note: The earliest layer (Amos 2:6-9:10) was composed in the late 8th or early 7th century BCE; the
+    book was expanded and reshaped during the exile.
+  earliest_manuscript: null
+ISA:
+  scholarly_date: 8th-5th c. BCE, in three sections
+  note: Scholars distinguish First Isaiah (chs. 1-39, late 8th-early 7th century BCE), Second Isaiah (chs.
+    40-55, an anonymous prophet in exile in Babylon around mid-century) and Third Isaiah (chs. 56-66,
+    written in Jerusalem just after the exile, in the Persian period).
+  earliest_manuscript: null
+HOS:
+  scholarly_date: late 8th-early 7th c. BCE
+  note: Core traditions go back to the second half of the 8th century BCE; the book was expanded and reshaped
+    in the exile.
+  earliest_manuscript: null
+MIC:
+  scholarly_date: late 8th-early 7th c. BCE
+  note: Chapters 1-3 are the oldest part (c. 750-700 BCE); the book was expanded and reshaped in the exile.
+  earliest_manuscript: null
+NAM:
+  scholarly_date: 7th c. BCE
+  note: An oracle concerning Nineveh, the Assyrian city destroyed in 612 BCE; the text assumes the fall
+    of Thebes and calls for Nineveh's destruction.
+  earliest_manuscript: null
+ZEP:
+  scholarly_date: 7th c. BCE
+  note: Set in the reign of King Josiah (c. 649-609 BCE); expanded and reshaped in the exile.
+  earliest_manuscript: null
+HAB:
+  scholarly_date: 7th c. BCE
+  note: Possibly written shortly before the Battle of Carchemish in 605 BCE.
+  earliest_manuscript: null
+JOS:
+  scholarly_date: 7th-6th c. BCE
+  note: Part of the Deuteronomistic history (Deuteronomy-Kings), a unified work proposed by Martin Noth
+    in 1943. A first edition is placed under Josiah in the late 7th century BCE and a completed edition
+    in the exile; some scholars see further additions after the exile.
+  earliest_manuscript: null
+JDG:
+  scholarly_date: 7th-6th c. BCE
+  note: Part of the Deuteronomistic history (Deuteronomy-Kings), a unified work proposed by Martin Noth
+    in 1943. A first edition is placed under Josiah in the late 7th century BCE and a completed edition
+    in the exile; some scholars see further additions after the exile. The Song of Deborah (ch. 5) is
+    placed in the late 12th to late 11th century BCE, though dates in the monarchic period have been argued.
+  earliest_manuscript: null
+1SA:
+  scholarly_date: 7th-6th c. BCE
+  note: Part of the Deuteronomistic history (Deuteronomy-Kings), a unified work proposed by Martin Noth
+    in 1943. A first edition is placed under Josiah in the late 7th century BCE and a completed edition
+    in the exile; some scholars see further additions after the exile.
+  earliest_manuscript: null
+2SA:
+  scholarly_date: 7th-6th c. BCE
+  note: Part of the Deuteronomistic history (Deuteronomy-Kings), a unified work proposed by Martin Noth
+    in 1943. A first edition is placed under Josiah in the late 7th century BCE and a completed edition
+    in the exile; some scholars see further additions after the exile.
+  earliest_manuscript: null
+1KI:
+  scholarly_date: 7th-6th c. BCE
+  note: Part of the Deuteronomistic history (Deuteronomy-Kings), a unified work proposed by Martin Noth
+    in 1943. A first edition is placed under Josiah in the late 7th century BCE and a completed edition
+    in the exile; some scholars see further additions after the exile. The narrative ends with Jehoiachin's
+    release in Babylon about 560 BCE, which Noth took as the date of completion, though some find that
+    reasoning inadequate.
+  earliest_manuscript: null
+2KI:
+  scholarly_date: 7th-6th c. BCE
+  note: Part of the Deuteronomistic history (Deuteronomy-Kings), a unified work proposed by Martin Noth
+    in 1943. A first edition is placed under Josiah in the late 7th century BCE and a completed edition
+    in the exile; some scholars see further additions after the exile. The narrative ends with Jehoiachin's
+    release in Babylon about 560 BCE, which Noth took as the date of completion, though some find that
+    reasoning inadequate.
+  earliest_manuscript: null
+DEU:
+  scholarly_date: 7th-5th c. BCE, in layers
+  note: Began as a body of laws (chs. 5-26, placed under Josiah). Chapters 1-4 and 29-30 were added in
+    the exile to introduce the Deuteronomistic history. Later the book was detached, expanded (chs. 19-25,
+    27, 31-34) and made the conclusion of the Torah. The Song of Moses (ch. 32, without the editorial
+    32:44-55) is placed between the 12th and 8th centuries BCE.
+  earliest_manuscript: null
+OBA:
+  scholarly_date: c. 586 BCE
+  note: Its core arose around the fall of Jerusalem in 586 BCE.
+  earliest_manuscript: null
+LAM:
+  scholarly_date: after 586 BCE
+  note: Its background is the destruction of Jerusalem by Babylon in 586 BCE.
+  earliest_manuscript: null
+JER:
+  scholarly_date: late 7th-early 6th c. BCE; two versions
+  note: 'The prophet was active from the last decade of the 7th century into the early 6th. The book survives
+    in Greek and Hebrew versions, the Greek being the earlier: it was probably finalised in the early
+    Persian period and translated in the 3rd century BCE, while the later Hebrew (Masoretic) version dates
+    from between then and the 2nd century BCE.'
+  earliest_manuscript: null
+EZK:
+  scholarly_date: visions dated 593-571 BCE
+  note: The book dates its visions to 593-571 BCE (the prophet is placed in Babylon from 592) and probably
+    preserves much of the historical Ezekiel, but it grew over a long period with additions by a later
+    school of followers.
+  earliest_manuscript: null
+GEN:
+  scholarly_date: post-exilic; final text by c. 250 BCE
+  note: 'Most critical scholars hold that the Torah reached its present form after the exile; manuscript
+    evidence sets 250 BCE as the latest possible date for its final text. Genesis is seen as a post-exilic
+    blend of Priestly and non-Priestly material. The Documentary hypothesis explains the Torah as drawn
+    from four sources (schools of writers rather than individuals): Priestly, Yahwist, Elohist and Deuteronomist.
+    The Priestly source is generally agreed to be post-exilic; there is no agreement about the others.'
+  earliest_manuscript: null
+EXO:
+  scholarly_date: post-exilic; final text by c. 250 BCE
+  note: An anthology drawn from nearly every period of Israel's history, brought into its present shape
+    in the post-exilic Torah. The Song of the Sea (Exodus 15) is placed in the late 13th century BCE.
+  earliest_manuscript: null
+LEV:
+  scholarly_date: exilic or post-exilic
+  note: Regarded as entirely Priestly in character, from the exilic or post-exilic period.
+  earliest_manuscript: null
+NUM:
+  scholarly_date: post-exilic; final text by c. 250 BCE
+  note: A Priestly reworking of an older non-Priestly (Yahwistic) original. The poem of Numbers 24 is
+    placed in the 11th-10th centuries BCE, and an early variant of the Priestly Blessing survives on the
+    Ketef Hinnom scrolls (late 7th-early 6th century BCE), the oldest surviving biblical text.
+  earliest_manuscript: null
+HAG:
+  scholarly_date: 520 BCE
+  note: Dates itself to the second year of the Persian king Darius, 520 BCE.
+  earliest_manuscript: null
+ZEC:
+  scholarly_date: late 6th-3rd c. BCE
+  note: Chapters 1-8 are contemporary with Haggai (520 BCE); chapters 9-14 are later, placed between the
+    5th and 3rd centuries BCE.
+  earliest_manuscript: null
+MAL:
+  scholarly_date: 5th c. BCE
+  note: Contemporary with, or just before, the missions of Ezra and Nehemiah, which are themselves hard
+    to date.
+  earliest_manuscript: null
+JOL:
+  scholarly_date: 450-350 BCE
+  note: Placed in the late Persian period, with Hellenistic dates also proposed.
+  earliest_manuscript: null
+1CH:
+  scholarly_date: 350-300 BCE
+  note: Composed between 400 and 250 BCE, probably 350-300, in the late Persian or early Hellenistic period.
+  earliest_manuscript: null
+2CH:
+  scholarly_date: 350-300 BCE
+  note: Composed between 400 and 250 BCE, probably 350-300, in the late Persian or early Hellenistic period.
+  earliest_manuscript: null
+EZR:
+  scholarly_date: 5th-3rd c. BCE
+  note: Ezra-Nehemiah was originally a single work. Its origins lie in the Persian period, and it may
+    have reached its final form as late as the Ptolemaic period, c. 300-200 BCE.
+  earliest_manuscript: null
+NEH:
+  scholarly_date: 5th-3rd c. BCE
+  note: Ezra-Nehemiah was originally a single work. Its origins lie in the Persian period, and it may
+    have reached its final form as late as the Ptolemaic period, c. 300-200 BCE.
+  earliest_manuscript: null
+RUT:
+  scholarly_date: Persian period
+  note: Commonly dated to the Persian period (538-332 BCE).
+  earliest_manuscript: null
+JOB:
+  scholarly_date: 6th-4th c. BCE
+  note: Generally placed between the 6th and 4th centuries BCE; it shares the wisdom outlook of Proverbs
+    and Ecclesiastes, and may reflect contact with Greek culture.
+  earliest_manuscript: null
+ECC:
+  scholarly_date: 450-180 BCE
+  note: Persian loanwords and Aramaic idioms rule out a date much before 450 BCE, and Ben Sira's use of
+    it (in Sirach) rules out a date after about 180 BCE.
+  earliest_manuscript: null
+PRO:
+  scholarly_date: cannot be dated as a whole
+  note: A collection of collections reflecting a way of life that lasted over a thousand years.
+  earliest_manuscript: null
+SNG:
+  scholarly_date: after the 6th c. BCE
+  note: Could have been composed at any time after the 6th century BCE; it may be as early as the 4th
+    or 5th century but seems to reflect contact with Greek culture.
+  earliest_manuscript: null
+JON:
+  scholarly_date: Persian or Hellenistic period
+  note: Dated no later than the 2nd century BCE. Critical scholars generally read it as a fictional tale.
+  earliest_manuscript: null
+PSA:
+  scholarly_date: pre-exilic to Hellenistic
+  note: The first two-thirds of the Psalter are mostly pre-exilic and the last third mostly post-exilic.
+    A possible early collection of Davidic psalms ending at Psalm 89 dates from the exile; the book probably
+    took its five-part shape after the exile and kept being revised into Hellenistic and even Roman times.
+    Psalm 29 is placed among the oldest material (12th-10th century BCE).
+  earliest_manuscript: null
+EST:
+  scholarly_date: 3rd-4th c. BCE
+  note: Usually placed in the 3rd or 4th century BCE.
+  earliest_manuscript: null
+DAN:
+  scholarly_date: 168-164 BCE
+  note: Can be dated fairly precisely from its veiled prediction of the death of a Greek king of Syria.
+  earliest_manuscript: null
+GAL:
+  scholarly_date: c. 48 or 55 CE
+  note: An undisputed Pauline letter, and with 1 Thessalonians one of the two earliest writings in this
+    edition. The date depends on whether it was sent to northern Galatia (the later date) or southern
+    Galatia.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+1TH:
+  scholarly_date: c. 51 CE
+  note: One of the earliest genuine Pauline letters; some date it about 50 CE.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+2TH:
+  scholarly_date: c. 51 CE or after 70 CE
+  note: If genuine, it follows closely on 1 Thessalonians; some scholars see a much later author writing
+    in Paul's name.
+  earliest_manuscript: P92 (c. 300 CE)
+1CO:
+  scholarly_date: c. 53-57 CE
+  note: An undisputed Pauline letter; Paul says he plans to revisit the church he founded around 50-52
+    CE.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+PHP:
+  scholarly_date: c. 54-55 CE
+  note: A genuine Pauline letter. It mentions Caesar's household, but some of its news cannot have come
+    from Rome, which points to an earlier imprisonment, perhaps at Ephesus.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+PHM:
+  scholarly_date: c. 54-55 CE
+  note: A genuine Pauline letter, written from an imprisonment (probably at Ephesus) that Paul expects
+    to end soon.
+  earliest_manuscript: P87 (3rd c. CE)
+2CO:
+  scholarly_date: c. 55-58 CE
+  note: An undisputed Pauline letter, written in Macedonia after Paul left Ephesus.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+ROM:
+  scholarly_date: c. 57-58 CE
+  note: An undisputed Pauline letter, written as Paul prepared to leave Asia Minor and Greece, hoping
+    to work in Spain.
+  earliest_manuscript: P46 (mid-2nd to mid-3rd c. CE)
+COL:
+  scholarly_date: c. 62 CE or after 70 CE
+  note: Some place it late in Paul's career, around his Roman imprisonment; its language and theology
+    lead others to an unknown author writing in Paul's name.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+MRK:
+  scholarly_date: c. 65-73 CE
+  note: References to persecution and war in Judea point either to Nero's persecution at Rome or to the
+    Jewish revolt.
+  earliest_manuscript: P45 (c. 250 CE)
+JAS:
+  scholarly_date: c. 65-85 CE
+  note: More an exhortation than a letter; the quality of its Greek makes authorship by James the brother
+    of Jesus unlikely.
+  earliest_manuscript: P20, P23 (early 3rd c. CE)
+1PE:
+  scholarly_date: c. 75-90 CE
+  note: ''
+  earliest_manuscript: P72 (3rd/4th c. CE)
+MAT:
+  scholarly_date: c. 80-90 CE
+  note: Reflects the final separation of church and synagogue (c. 85 CE) and the Roman destruction of
+    the Temple in 70 CE, and uses Mark as a source.
+  earliest_manuscript: P104 (2nd c. CE)
+LUK:
+  scholarly_date: c. 80-90 CE
+  note: Written a generation after the first disciples, draws on Mark, and addresses concerns raised by
+    the Temple's destruction in 70 CE.
+  earliest_manuscript: P4, P75 (c. 175-250 CE)
+ACT:
+  scholarly_date: c. 80-90 CE
+  note: Dated with Luke because it uses Mark and looks back on Jerusalem's fall. If it knows Paul's letters
+    and Josephus, an early 2nd-century date is more likely.
+  earliest_manuscript: P29, P45, P48, P53, P91 (c. 250 CE)
+EPH:
+  scholarly_date: c. 80-90 CE
+  note: Many scholars think it was written after Paul's death in Rome by an author using his name.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+HEB:
+  scholarly_date: c. 80-90 CE
+  note: Its polished Greek and theology do not match Paul's undisputed letters, but the mention of Timothy
+    led to its early grouping with the Pauline writings.
+  earliest_manuscript: P46 (late 2nd or 3rd c. CE)
+JHN:
+  scholarly_date: c. 90-100 CE
+  note: The upper limit comes from evidence that the gospel was known early in the 2nd century; the lower
+    from a reference to Christians being expelled from synagogues.
+  earliest_manuscript: P52 (c. 125-175 CE)
+1JN:
+  scholarly_date: c. 90-110 CE
+  note: The letters give no clear indication of date; scholars tend to place them about a decade after
+    the Gospel of John.
+  earliest_manuscript: P9, Uncial 0232, Codex Sinaiticus (3rd/4th c. CE)
+2JN:
+  scholarly_date: c. 90-110 CE
+  note: The letters give no clear indication of date; scholars tend to place them about a decade after
+    the Gospel of John.
+  earliest_manuscript: P9, Uncial 0232, Codex Sinaiticus (3rd/4th c. CE)
+3JN:
+  scholarly_date: c. 90-110 CE
+  note: The letters give no clear indication of date; scholars tend to place them about a decade after
+    the Gospel of John.
+  earliest_manuscript: P9, Uncial 0232, Codex Sinaiticus (3rd/4th c. CE)
+REV:
+  scholarly_date: c. 95 CE
+  note: Clues in the visions point to the reign of the emperor Domitian (81-96 CE), before the writing
+    of 1 and 2 Timothy, Titus and the letters of John in traditional scholarship.
+  earliest_manuscript: P98 (c. 150-200 CE)
+1TI:
+  scholarly_date: c. 100 CE
+  note: With 2 Timothy and Titus, it reflects a more developed church organisation than Paul's undisputed
+    letters.
+  earliest_manuscript: Codex Sinaiticus (c. 350 CE); P32 (c. 200 CE)
+2TI:
+  scholarly_date: c. 100 CE
+  note: With 1 Timothy and Titus, it reflects a more developed church organisation than Paul's undisputed
+    letters.
+  earliest_manuscript: Codex Sinaiticus (c. 350 CE); P32 (c. 200 CE)
+TIT:
+  scholarly_date: c. 100 CE
+  note: With 1 and 2 Timothy, it reflects a more developed church organisation than Paul's undisputed
+    letters.
+  earliest_manuscript: Codex Sinaiticus (c. 350 CE); P32 (c. 200 CE)
+JUD:
+  scholarly_date: uncertain
+  note: Appears to come after the apostolic letters were circulating but before 2 Peter, which uses it.
+  earliest_manuscript: P72 (3rd/4th c. CE)
+2PE:
+  scholarly_date: c. 110 CE
+  note: 'Apparently the latest writing in the set: it quotes Jude, assumes knowledge of Paul''s letters
+    and refers to the story of the Transfiguration.'
+  earliest_manuscript: P72 (3rd/4th c. CE)
