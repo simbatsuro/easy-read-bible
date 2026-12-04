@@ -20,14 +20,32 @@ replace `lib/main.dart`, restore it from the zip.
 
 ## Putting your real text in the app
 
+One folder per Bible version under `source/` (see `source/usfm/README.md`):
+
+    source/usfm/   your LEB files
+    source/nrsv/   edition.yaml + NRSV files
+    source/nkjv/   edition.yaml + NKJV files
+
 From the project root:
 
-    make app-data      # builds build/edition.sqlite from source/usfm
-                       # and copies it + edition_version.txt into apps/mobile/assets/
+    make app-data      # builds every version into apps/mobile/assets/editions/
 
-The app copies the bundled database into its own storage on first launch, and
-again whenever `assets/edition_version.txt` changes (the version is a hash of
-the text), so a rebuilt edition replaces the old one automatically.
+Then stop the app and run `flutter run` again (assets are bundled at build
+time). The app copies each version's database into its own storage on first
+use, and again whenever that version's text changes.
+
+## Navigation
+
+- The reader is the home screen. The app bar has two buttons: the passage
+  (`John 3`) and the version (`LEB`).
+- Tap the passage to open **Go to**: Book -> Chapter -> Verse. Books are in the
+  standard order (Old Testament / New Testament / Deuterocanonical) with a
+  switch to the chronological order.
+- Tap the version to switch. Your book and chapter carry over, because places
+  are stored as book codes (JHN), not per-version ids.
+- Swipe left/right between chapters; the buttons at the foot of a chapter step
+  across book boundaries.
+- Search covers the current version.
 
 ## Release build
 
@@ -36,20 +54,23 @@ the text), so a rebuilt edition replaces the old one automatically.
 
 ## Layout
 
-    lib/main.dart                  providers + app shell
-    lib/data/edition_db.dart       opens the DB; books / verses / notes / search queries
-    lib/data/models.dart           row classes
-    lib/state/reader_state.dart    last position and text size (shared_preferences)
-    lib/ui/home_page.dart          Books | Search tabs, grouped by period, "Continue"
-    lib/ui/chapter_picker_page.dart
-    lib/ui/reader_page.dart        PageView of chapters; verses, poetry, headings
-    lib/ui/search_page.dart        FTS4 search, tap a hit to open and highlight the verse
-    lib/ui/markup.dart             tokenizer for <i> and [[fn:x]] (unit-tested)
-    lib/ui/widgets/verse_text.dart inline markup -> TextSpans, tappable footnote letters
+    lib/main.dart                    loads AppState; provider above MaterialApp
+    lib/data/edition_store.dart      reads editions.json; copies/opens each version's DB
+    lib/data/edition_db.dart         books / verses / notes / search queries (one version)
+    lib/data/models.dart             EditionMeta, BookInfo, VerseRow, ...
+    lib/state/app_state.dart         version, book code, chapter, text size, book order
+    lib/ui/home_shell.dart           Read | Search tabs
+    lib/ui/read_screen.dart          app bar (passage + version), chapter pager, chapter view
+    lib/ui/picker_page.dart          Go to: Book -> Chapter -> Verse
+    lib/ui/search_page.dart          FTS4 search in the current version
+    lib/ui/markup.dart               tokenizer for <i> and [[fn:x]] (unit-tested)
+    lib/ui/widgets/edition_sheet.dart  version selector
+    lib/ui/widgets/verse_text.dart   inline markup -> TextSpans, tappable footnote letters
     lib/ui/widgets/notes_sheet.dart  Footnotes | Dating bottom sheet
 
 ## Notes
 
 - Search uses SQLite FTS4 (every Android version has it); words match as prefixes.
 - Verse text uses the markup described in `core/parser/usfm.py`.
-- Not yet done: bookmarks/highlights, verse sharing, a settings page.
+- Dating notes and the chronological order come from `data/` and are attached to every version.
+- Not yet done: bookmarks/highlights, verse sharing, a settings page, parallel (side-by-side) versions.

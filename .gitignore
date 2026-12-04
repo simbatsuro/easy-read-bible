@@ -1,5 +1,9 @@
+build/*
 !build/.gitkeep
-!source/usfm/README.md
+source/*/*.sfm
+source/*/*.usfm
+source/*/*.SFM
 __pycache__/
 *.pyc
 .venv/
+.DS_Store*

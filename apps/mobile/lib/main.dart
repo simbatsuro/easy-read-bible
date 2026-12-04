@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import 'data/edition_db.dart';
-import 'state/reader_state.dart';
-import 'ui/home_page.dart';
+import 'state/app_state.dart';
+import 'ui/home_shell.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -18,10 +17,7 @@ class BibleApp extends StatefulWidget {
 }
 
 class _BibleAppState extends State<BibleApp> {
-  late final Future<(EditionDb, ReaderState)> _boot = _load();
-
-  Future<(EditionDb, ReaderState)> _load() async =>
-      (await EditionDb.open(), await ReaderState.load());
+  late final Future<AppState> _boot = AppState.load();
 
   Widget _shell(Widget home) => MaterialApp(
         title: 'Bible',
@@ -37,7 +33,7 @@ class _BibleAppState extends State<BibleApp> {
 
   @override
   Widget build(BuildContext context) {
-    return FutureBuilder<(EditionDb, ReaderState)>(
+    return FutureBuilder<AppState>(
       future: _boot,
       builder: (context, snapshot) {
         if (snapshot.hasError) {
@@ -45,7 +41,7 @@ class _BibleAppState extends State<BibleApp> {
             body: Center(
               child: Padding(
                 padding: const EdgeInsets.all(24),
-                child: Text('Could not open the edition.\n${snapshot.error}'),
+                child: Text('Could not open the editions.\n${snapshot.error}'),
               ),
             ),
           ));
@@ -54,14 +50,10 @@ class _BibleAppState extends State<BibleApp> {
           return _shell(
               const Scaffold(body: Center(child: CircularProgressIndicator())));
         }
-        final (db, state) = snapshot.data!;
-        // Providers sit above MaterialApp so every pushed route can see them.
-        return MultiProvider(
-          providers: [
-            Provider<EditionDb>.value(value: db),
-            ChangeNotifierProvider<ReaderState>.value(value: state),
-          ],
-          child: _shell(const HomePage()),
+        // The provider sits above MaterialApp so every pushed route can see it.
+        return ChangeNotifierProvider<AppState>.value(
+          value: snapshot.data!,
+          child: _shell(const HomeShell()),
         );
       },
     );

@@ -19,16 +19,19 @@
 
 ## Migration (each step keeps `make demo` working)
 
-1. **Data first.** Make the script load `data/book_order.yaml`,
+1. **Data first.** Make the PDF script load `data/book_order.yaml`,
    `data/dating_notes.yaml` and `data/front_matter/*` instead of its built-in
-   copies. Delete the copies. (Low risk, big editing win.)
-2. **Parser.** Move the parsing functions into `core/parser/usfm.py`, returning
-   `core.model.Book`. Add a test per fixture.
-3. **Builder.** Implement `core/build.py` to write `build/edition.json`.
-4. **PDF renderer** reads the Edition instead of raw USFM. Output must match
-   step 0 (compare the PDFs).
-5. Add renderers (docx, epub, html) and the web app, then wrap it for mobile
-   and desktop.
+   copies, then delete the copies. *(Not done: `core/build.py` and the app
+   already read these files; the PDF script does not.)*
+2. **Parser.** DONE for the app: `core/parser/usfm.py` returns `core.model.Book`
+   (handles `\f` and `\ef` notes, `\fq`, `\xt`, poetry, headings, front matter).
+3. **Builder.** DONE: `core/build.py --all` writes one SQLite database per version
+   (books, verses, notes, FTS4 index) plus `editions.json`, which the app reads.
+4. **PDF renderer** reads the Edition instead of raw USFM, so there is one parser.
+   Output must match today's PDF (compare page by page). Until then, fix markup
+   bugs in both places.
+5. Add renderers (docx, epub, html) and the web app; desktop wraps the web app.
+   Mobile is the Flutter app in `apps/mobile/`.
 
 ## Rules of thumb
 

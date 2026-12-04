@@ -3,12 +3,14 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../data/edition_db.dart';
 import '../data/models.dart';
-import 'reader_page.dart';
+import '../state/app_state.dart';
 
 class SearchPage extends StatefulWidget {
-  const SearchPage({super.key});
+  const SearchPage({super.key, required this.onOpenReader});
+
+  /// Called after a result is tapped, so the shell can switch to the Read tab.
+  final VoidCallback onOpenReader;
 
   @override
   State<SearchPage> createState() => _SearchPageState();
@@ -18,17 +20,8 @@ class _SearchPageState extends State<SearchPage> {
   final _controller = TextEditingController();
   Timer? _debounce;
   List<SearchHit> _hits = const [];
-  Map<int, BookInfo> _books = const {};
   bool _busy = false;
   String _lastQuery = '';
-
-  @override
-  void initState() {
-    super.initState();
-    context.read<EditionDb>().books().then((list) {
-      if (mounted) setState(() => _books = {for (final b in list) b.id: b});
-    });
-  }
 
   @override
   void dispose() {
@@ -52,7 +45,7 @@ class _SearchPageState extends State<SearchPage> {
       });
       return;
     }
-    final db = context.read<EditionDb>();
+    final db = context.read<AppState>().db;
     setState(() => _busy = true);
     final hits = await db.search(query);
     if (!mounted) return;
@@ -77,15 +70,10 @@ class _SearchPageState extends State<SearchPage> {
   }
 
   void _open(SearchHit hit) {
-    final book = _books[hit.bookId];
-    if (book == null) return;
-    Navigator.of(context).push(MaterialPageRoute<void>(
-      builder: (_) => ReaderPage(
-        book: book,
-        chapter: hit.chapter,
-        highlightVerse: hit.chapter == 0 ? null : hit.number,
-      ),
-    ));
+    context
+        .read<AppState>()
+        .goTo(hit.code, hit.chapter, verse: hit.chapter == 0 ? null : hit.number);
+    widget.onOpenReader();
   }
 
   @override
@@ -100,7 +88,7 @@ class _SearchPageState extends State<SearchPage> {
             onChanged: _onChanged,
             onSubmitted: _run,
             decoration: InputDecoration(
-              hintText: 'Search the text',
+              hintText: 'Search ${context.watch<AppState>().edition.abbreviation}',
               prefixIcon: const Icon(Icons.search),
               border: const OutlineInputBorder(),
               suffixIcon: _controller.text.isEmpty

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "leb",
+    "abbreviation": "LEB",
+    "name": "Lexham English Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "leb.sqlite",
+    "version": "a2c9d659c68c"
+  }
+]

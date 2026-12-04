@@ -19,18 +19,26 @@ to `66 …`) into `source/usfm/` and run:
 
 | Folder | What it is | Status |
 |---|---|---|
-| `source/usfm/` | your untouched .sfm files | put files here |
-| `data/` | print order, dates, dating notes, credits (editable data) | exported, ready to edit |
-| `core/` | parser, data model, edition builder (shared by every output) | **stubs** |
-| `renderers/pdf/` | `sfm_to_pdf.py`, the current working script | **working** |
+| `source/<version>/` | one folder of untouched .sfm files per Bible version (LEB, NRSV, ...) | put files here |
+| `data/` | print order, dates, dating notes, front matter (editable data) | ready to edit |
+| `core/` | USFM parser, data model, edition builder (one database per version) | **working** |
+| `renderers/pdf/` | `sfm_to_pdf.py`, the print-layout PDF script | **working** |
 | `renderers/docx`, `epub`, `html` | other output formats | stubs |
-| `apps/web`, `mobile`, `desktop` | apps that read the built edition | placeholders |
-| `tests/` | dummy fixtures and a smoke test | working |
+| `apps/mobile/` | Flutter Android app over `edition.sqlite` | **v1 written, see its README** |
+| `apps/web`, `apps/desktop` | further apps | placeholders |
+| `tests/` | dummy fixtures and tests | working |
 | `docs/ARCHITECTURE.md` | how it fits together and the migration plan | read this |
 
 ## Important
 
-`renderers/pdf/sfm_to_pdf.py` is still the whole pipeline in one file: it
-parses the USFM itself and carries its own copy of the order and dating
-tables. The files in `data/` are exports of those tables, not yet read by the
-script. See the migration steps in `docs/ARCHITECTURE.md`.
+`renderers/pdf/sfm_to_pdf.py` still parses the USFM itself and carries its own
+copy of the order and dating tables, so the PDF and the app currently use two
+parsers. They agree on the fixtures, but when you fix a markup bug, fix it in
+both until the PDF renderer is moved onto `core/` (docs/ARCHITECTURE.md, step 4).
+The files in `data/` are what `core/build.py` (and so the app) reads.
+
+## Quick start for the app
+
+    make demo-db                      # two dummy versions into apps/mobile/assets/editions
+    make app-data                     # your real versions from source/*/
+    cd apps/mobile && cat README.md   # Flutter steps
