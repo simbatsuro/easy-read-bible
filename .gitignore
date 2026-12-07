@@ -5,3 +5,31 @@ __pycache__/
 .venv/
 .DS_Store*
 
+# Flutter build output
+**/build/
+**/.dart_tool/
+
+# Flutter generated files
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+
+# Android generated files
+**/.gradle/
+**/local.properties
+**/captures/
+**/*.apk
+**/*.aab
+
+# Dart generated files
+**/*.dill
+**/*.dill.track.dill
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
