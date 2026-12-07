@@ -17,6 +17,13 @@ app-data:
 demo-db:
 	$(PY) -m core.build --all tests/fixtures/source data apps/mobile/assets/editions
 
+# ---- Desktop apps (run each on its own OS; see apps/mobile/README.md) ---------
+desktop-macos:
+	scripts/package_macos.sh
+
+desktop-linux:
+	scripts/package_linux_deb.sh
+
 # Check what the importer makes of an XML Bible:  make inspect FILE="source/xml/My Bible.xml"
 inspect:
 	$(PY) -m core.inspect_xml "$(FILE)"
@@ -31,4 +38,4 @@ docx epub html:
 clean:
 	rm -f build/*.pdf
 
-.PHONY: pdf demo app-data demo-db inspect test docx epub html clean
+.PHONY: pdf demo app-data demo-db inspect desktop-macos desktop-linux test docx epub html clean

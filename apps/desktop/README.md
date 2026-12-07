@@ -1,3 +1,3 @@
-# Desktop app (placeholder)
+# Desktop app
 
-Wrap apps/web with Tauri (or Electron). Nothing here yet.
+Desktop (macOS and Linux) is built from the Flutter app in `apps/mobile/`; see its README, section \"Desktop\". This folder is unused.

@@ -25,8 +25,9 @@ to `66 …`) into `source/usfm/` and run:
 | `core/` | USFM parser, data model, edition builder (one database per version) | **working** |
 | `renderers/pdf/` | `sfm_to_pdf.py`, the print-layout PDF script | **working** |
 | `renderers/docx`, `epub`, `html` | other output formats | stubs |
-| `apps/mobile/` | Flutter Android app over `edition.sqlite` | **v1 written, see its README** |
-| `apps/web`, `apps/desktop` | further apps | placeholders |
+| `apps/mobile/` | Flutter app (Android, macOS, Linux) over the edition databases | **v1 written, see its README** |
+| `scripts/` | `package_macos.sh` (.dmg), `package_linux_deb.sh` (.deb) | **written; run on each OS** |
+| `apps/web` | a web app | placeholder (`apps/desktop` is unused: desktop is in `apps/mobile`) |
 | `tests/` | dummy fixtures and tests | working |
 | `docs/ARCHITECTURE.md` | how it fits together and the migration plan | read this |
 
