@@ -7,8 +7,11 @@ class EditionDb {
   EditionDb._(this._db);
   final Database _db;
 
-  static Future<EditionDb> openFile(String path) async =>
-      EditionDb._(await openDatabase(path, readOnly: true));
+  /// Uses the global databaseFactory, which main() points at the FFI
+  /// implementation on Linux/Windows.
+  static Future<EditionDb> openFile(String path) async => EditionDb._(
+      await databaseFactory.openDatabase(path,
+          options: OpenDatabaseOptions(readOnly: true)));
 
   Future<List<BookInfo>> books() async {
     final rows = await _db.query('books', orderBy: 'ord');

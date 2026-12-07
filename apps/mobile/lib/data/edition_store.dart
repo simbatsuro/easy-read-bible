@@ -4,8 +4,7 @@ import 'dart:io';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:path/path.dart' as p;
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:sqflite/sqflite.dart';
-
+import '../platform.dart';
 import 'edition_db.dart';
 import 'models.dart';
 
@@ -27,7 +26,7 @@ class EditionStore {
     final cached = _open[meta.id];
     if (cached != null) return cached;
 
-    final dir = await getDatabasesPath();
+    final dir = await databaseDirectory();
     final path = p.join(dir, 'edition_${meta.id}.sqlite');
     final prefs = await SharedPreferences.getInstance();
     final key = 'edition_version_${meta.id}';

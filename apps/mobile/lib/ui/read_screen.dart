@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
 import '../data/edition_db.dart';
@@ -10,8 +11,14 @@ import 'widgets/notes_sheet.dart';
 import 'widgets/verse_text.dart';
 
 /// The main screen: [ John 3 v ] [ LEB v ] in the app bar, chapters you swipe.
+///
+/// On a desktop: Left/Right arrows change chapter, Ctrl/Cmd+F opens Search, the
+/// chapter is kept to a readable width, and the app bar has previous/next buttons.
 class ReadScreen extends StatelessWidget {
-  const ReadScreen({super.key});
+  const ReadScreen({super.key, this.onSearch});
+
+  /// Switches the shell to the Search tab (Ctrl/Cmd+F).
+  final VoidCallback? onSearch;
 
   Future<void> _openSheet(BuildContext context, AppState s,
       {int tab = 0, String? highlight}) async {
@@ -38,7 +45,29 @@ class ReadScreen extends StatelessWidget {
     }
     final reference = book.isPreface ? book.name : '${book.name} ${s.chapter}';
 
-    return Scaffold(
+    final wide = MediaQuery.sizeOf(context).width >= 720;
+    final previous = s.previousOf(book.code, s.chapter);
+    final next = s.nextOf(book.code, s.chapter);
+    void step(ChapterRef? ref) {
+      if (ref != null) s.goTo(ref.code, ref.chapter);
+    }
+
+    Widget pager = ChapterPager(
+      key: ValueKey('${s.edition.id}:${book.code}'),
+      db: s.db,
+      book: book,
+      chapter: s.chapter,
+      highlightVerse: s.highlightVerse,
+      onNote: (label) => _openSheet(context, s, highlight: label),
+    );
+    if (wide) {
+      pager = Center(
+        child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 780), child: pager),
+      );
+    }
+
+    final scaffold = Scaffold(
       appBar: AppBar(
         titleSpacing: 8,
         title: Row(
@@ -75,6 +104,18 @@ class ReadScreen extends StatelessWidget {
           ],
         ),
         actions: [
+          if (wide) ...[
+            IconButton(
+              tooltip: 'Previous chapter',
+              icon: const Icon(Icons.chevron_left),
+              onPressed: previous == null ? null : () => step(previous),
+            ),
+            IconButton(
+              tooltip: 'Next chapter',
+              icon: const Icon(Icons.chevron_right),
+              onPressed: next == null ? null : () => step(next),
+            ),
+          ],
           IconButton(
             tooltip: 'Footnotes',
             icon: const Icon(Icons.format_list_numbered),
@@ -99,14 +140,19 @@ class ReadScreen extends StatelessWidget {
           ),
         ],
       ),
-      body: ChapterPager(
-        key: ValueKey('${s.edition.id}:${book.code}'),
-        db: s.db,
-        book: book,
-        chapter: s.chapter,
-        highlightVerse: s.highlightVerse,
-        onNote: (label) => _openSheet(context, s, highlight: label),
-      ),
+      body: pager,
+    );
+
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.arrowLeft): () => step(previous),
+        const SingleActivator(LogicalKeyboardKey.arrowRight): () => step(next),
+        if (onSearch != null) ...{
+          const SingleActivator(LogicalKeyboardKey.keyF, control: true): onSearch!,
+          const SingleActivator(LogicalKeyboardKey.keyF, meta: true): onSearch!,
+        },
+      },
+      child: Focus(autofocus: true, child: scaffold),
     );
   }
 }

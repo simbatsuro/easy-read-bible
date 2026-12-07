@@ -1,12 +1,34 @@
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
+import 'platform.dart';
 import 'state/app_state.dart';
 import 'ui/home_shell.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  if (usesSqfliteFfi) {
+    // Linux (and Windows) have no native sqflite plugin: use SQLite via FFI.
+    sqfliteFfiInit();
+    databaseFactory = databaseFactoryFfi;
+  }
   runApp(const BibleApp());
+}
+
+/// Lets a mouse or trackpad drag the chapter pager and scroll views, as a
+/// finger would on a phone.
+class _AppScrollBehavior extends MaterialScrollBehavior {
+  const _AppScrollBehavior();
+
+  @override
+  Set<PointerDeviceKind> get dragDevices => {
+        PointerDeviceKind.touch,
+        PointerDeviceKind.mouse,
+        PointerDeviceKind.stylus,
+        PointerDeviceKind.trackpad,
+      };
 }
 
 class BibleApp extends StatefulWidget {
@@ -22,6 +44,7 @@ class _BibleAppState extends State<BibleApp> {
   Widget _shell(Widget home) => MaterialApp(
         title: 'Bible',
         debugShowCheckedModeBanner: false,
+        scrollBehavior: const _AppScrollBehavior(),
         theme: ThemeData(colorSchemeSeed: Colors.brown, useMaterial3: true),
         darkTheme: ThemeData(
           colorSchemeSeed: Colors.brown,
