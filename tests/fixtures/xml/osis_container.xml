@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+ <osisText osisIDWork="DEMOOSIS" osisRefWork="Bible">
+  <header><work osisWork="DEMOOSIS"><title>Demo OSIS Bible</title></work></header>
+  <div type="bookGroup"><div type="book" osisID="Ps">
+   <title type="main">The Psalms</title>
+   <chapter osisID="Ps.23">
+    <title type="psalm">A Psalm of David</title>
+    <lg>
+     <l><verse osisID="Ps.23.1">The LORD is my <transChange type="added">own</transChange> shepherd;</verse></l>
+     <l><verse osisID="Ps.23.2">he makes me lie down<note type="translation">Or <q>rest</q></note> in pastures.</verse></l>
+    </lg>
+   </chapter>
+  </div>
+  <div type="book" osisID="John">
+   <chapter osisID="John.3">
+    <p><verse osisID="John.3.16">For God so loved the world<note type="crossReference">Rom 5:8</note>.</verse>
+    <verse osisID="John.3.17">For God did not send his Son.</verse></p>
+   </chapter>
+  </div></div>
+ </osisText>
+</osis>

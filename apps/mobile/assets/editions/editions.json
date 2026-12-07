@@ -7,5 +7,554 @@
     "language": "en",
     "file": "leb.sqlite",
     "version": "a2c9d659c68c"
+  },
+  {
+    "id": "englishk21",
+    "abbreviation": "ENGLISHK21",
+    "name": "21st Century KJV",
+    "copyright": "",
+    "language": "en",
+    "file": "englishk21.sqlite",
+    "version": "1519b9b2174a"
+  },
+  {
+    "id": "englishacv",
+    "abbreviation": "ENGLISHACV",
+    "name": "A Conservative Version",
+    "copyright": "",
+    "language": "en",
+    "file": "englishacv.sqlite",
+    "version": "0dbc89cbf8f4"
+  },
+  {
+    "id": "englishakj",
+    "abbreviation": "ENGLISHAKJ",
+    "name": "American King James Version (1999)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishakj.sqlite",
+    "version": "b3588302e3f7"
+  },
+  {
+    "id": "englishasv",
+    "abbreviation": "ENGLISHASV",
+    "name": "American Standard Version (1901)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishasv.sqlite",
+    "version": "8825669a6598"
+  },
+  {
+    "id": "englishamp",
+    "abbreviation": "ENGLISHAMP",
+    "name": "Amplified Bible (1965)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishamp.sqlite",
+    "version": "53fcfacb6ab7"
+  },
+  {
+    "id": "englishabc",
+    "abbreviation": "ENGLISHABC",
+    "name": "Apostles' Bible Complete (2004)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishabc.sqlite",
+    "version": "61b0e63cf4be"
+  },
+  {
+    "id": "bengalibsi2016ovbibleov",
+    "abbreviation": "Bengali (BSI) 2016 O.V. Bible, পবিএ বাইবেল O.V",
+    "name": "Bengali Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "bengalibsi2016ovbibleov.sqlite",
+    "version": "1d46883e8ab1"
+  },
+  {
+    "id": "englishbbe",
+    "abbreviation": "ENGLISHBBE",
+    "name": "Bible in Basic English (1964)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishbbe.sqlite",
+    "version": "b246276e0438"
+  },
+  {
+    "id": "englishbib",
+    "abbreviation": "ENGLISHBIB",
+    "name": "Bishop's Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "englishbib.sqlite",
+    "version": "d5fa41a6928e"
+  },
+  {
+    "id": "brentonsenglishseptuagint",
+    "abbreviation": "Brenton's English Septuagint",
+    "name": "Brenton's English Septuagint",
+    "copyright": "",
+    "language": "en",
+    "file": "brentonsenglishseptuagint.sqlite",
+    "version": "3207b0ed7ade"
+  },
+  {
+    "id": "englishcev",
+    "abbreviation": "ENGLISHCEV",
+    "name": "Complementary English Version (1995)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishcev.sqlite",
+    "version": "ada1fed4443e"
+  },
+  {
+    "id": "englishcvb",
+    "abbreviation": "ENGLISHCVB",
+    "name": "Coverdale Bible (1535)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishcvb.sqlite",
+    "version": "de0de8053535"
+  },
+  {
+    "id": "englisherv",
+    "abbreviation": "ENGLISHERV",
+    "name": "Easy to Read Revised Version (2005)",
+    "copyright": "",
+    "language": "en",
+    "file": "englisherv.sqlite",
+    "version": "88b209820186"
+  },
+  {
+    "id": "englishj2k",
+    "abbreviation": "ENGLISHJ2K",
+    "name": "English Jubilee 2000 Bible (2000)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishj2k.sqlite",
+    "version": "c2fc3999b348"
+  },
+  {
+    "id": "elpg",
+    "abbreviation": "ELPG",
+    "name": "English Lo Parishuddha Grandham",
+    "copyright": "",
+    "language": "en",
+    "file": "elpg.sqlite",
+    "version": "6e415779365e"
+  },
+  {
+    "id": "englishesv",
+    "abbreviation": "ENGLISHESV",
+    "name": "English Standard Version (2001)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishesv.sqlite",
+    "version": "a4ddd6865485"
+  },
+  {
+    "id": "englishgnv",
+    "abbreviation": "ENGLISHGNV",
+    "name": "Geneva Bible (1599)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishgnv.sqlite",
+    "version": "8e758eda9626"
+  },
+  {
+    "id": "englishhnv",
+    "abbreviation": "ENGLISHHNV",
+    "name": "Hebrew Names Version",
+    "copyright": "",
+    "language": "en",
+    "file": "englishhnv.sqlite",
+    "version": "04bf6d263b3c"
+  },
+  {
+    "id": "hindi",
+    "abbreviation": "Hindi",
+    "name": "Hindi Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "hindi.sqlite",
+    "version": "7c0af0a517ff"
+  },
+  {
+    "id": "englishcsb",
+    "abbreviation": "ENGLISHCSB",
+    "name": "Holman Christian Standard Bible (2004)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishcsb.sqlite",
+    "version": "06be9ea8e4b6"
+  },
+  {
+    "id": "englishhbr",
+    "abbreviation": "ENGLISHHBR",
+    "name": "Holy Bible Revised Version (1885)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishhbr.sqlite",
+    "version": "6ca5b2d7d6a2"
+  },
+  {
+    "id": "kannada",
+    "abbreviation": "Kannada",
+    "name": "Kannada Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "kannada.sqlite",
+    "version": "08655d46dd6a"
+  },
+  {
+    "id": "kingjamesversion",
+    "abbreviation": "King James Version",
+    "name": "King James Version (1769)",
+    "copyright": "",
+    "language": "en",
+    "file": "kingjamesversion.sqlite",
+    "version": "9da3e2d784ba"
+  },
+  {
+    "id": "englishlit",
+    "abbreviation": "ENGLISHLIT",
+    "name": "Literal Translation of Holy Bible (2000)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishlit.sqlite",
+    "version": "44318f1d6a4a"
+  },
+  {
+    "id": "malayalam",
+    "abbreviation": "Malayalam",
+    "name": "Malayalam Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "malayalam.sqlite",
+    "version": "f75a34352a8c"
+  },
+  {
+    "id": "englishmkj",
+    "abbreviation": "ENGLISHMKJ",
+    "name": "Modern King James Version (1962)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishmkj.sqlite",
+    "version": "4b4b2ea4d28b"
+  },
+  {
+    "id": "englishnab",
+    "abbreviation": "ENGLISHNAB",
+    "name": "New American Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnab.sqlite",
+    "version": "11bb0df36d79"
+  },
+  {
+    "id": "englishnau",
+    "abbreviation": "ENGLISHNAU",
+    "name": "New American Standard Bible (1995)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnau.sqlite",
+    "version": "63d5d2855708"
+  },
+  {
+    "id": "englishncb",
+    "abbreviation": "ENGLISHNCB",
+    "name": "New Century Version (1991)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishncb.sqlite",
+    "version": "c445fe05031b"
+  },
+  {
+    "id": "englishnet",
+    "abbreviation": "ENGLISHNET",
+    "name": "New English Translation (2005)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnet.sqlite",
+    "version": "6ad881dd2a91"
+  },
+  {
+    "id": "englishnir",
+    "abbreviation": "ENGLISHNIR",
+    "name": "New International Reader's Version (1998)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnir.sqlite",
+    "version": "6ad7c7fbf9f1"
+  },
+  {
+    "id": "englishniv",
+    "abbreviation": "ENGLISHNIV",
+    "name": "New International Version (1984) (US)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishniv.sqlite",
+    "version": "4c340f201410"
+  },
+  {
+    "id": "englishnib",
+    "abbreviation": "ENGLISHNIB",
+    "name": "New International Version (UK)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnib.sqlite",
+    "version": "1994dc7cc330"
+  },
+  {
+    "id": "englishnkj",
+    "abbreviation": "ENGLISHNKJ",
+    "name": "New King James Version (1982)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnkj.sqlite",
+    "version": "6b91176568a6"
+  },
+  {
+    "id": "englishnlv",
+    "abbreviation": "ENGLISHNLV",
+    "name": "New Life Version (1969)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnlv.sqlite",
+    "version": "3de8ed4b932d"
+  },
+  {
+    "id": "englishnlt",
+    "abbreviation": "ENGLISHNLT",
+    "name": "New Living Translation (1996)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnlt.sqlite",
+    "version": "3ace12f0dbd8"
+  },
+  {
+    "id": "englishnrs",
+    "abbreviation": "ENGLISHNRS",
+    "name": "New Revised Standard Version (1989)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnrs.sqlite",
+    "version": "3922bd007ae9"
+  },
+  {
+    "id": "englishkjr",
+    "abbreviation": "ENGLISHKJR",
+    "name": "Restored Name KJV",
+    "copyright": "",
+    "language": "en",
+    "file": "englishkjr.sqlite",
+    "version": "17a36236c7ee"
+  },
+  {
+    "id": "englishrsv",
+    "abbreviation": "ENGLISHRSV",
+    "name": "Revised Standard Version (1952)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishrsv.sqlite",
+    "version": "070d14a79edb"
+  },
+  {
+    "id": "englishrv",
+    "abbreviation": "ENGLISHRV",
+    "name": "Revised Version (1881-1885)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishrv.sqlite",
+    "version": "4b4bd76a28c4"
+  },
+  {
+    "id": "englishrwb",
+    "abbreviation": "ENGLISHRWB",
+    "name": "Revised Webster Update (1995)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishrwb.sqlite",
+    "version": "4f998d8f1d31"
+  },
+  {
+    "id": "englishemp",
+    "abbreviation": "ENGLISHEMP",
+    "name": "Rotherhams Emphasized Bible (1902)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishemp.sqlite",
+    "version": "9f3f2b192587"
+  },
+  {
+    "id": "tamil",
+    "abbreviation": "Tamil",
+    "name": "Tamil Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "tamil.sqlite",
+    "version": "8ac4643d5f02"
+  },
+  {
+    "id": "tb",
+    "abbreviation": "TB(",
+    "name": "Telugu Bible (BSI)",
+    "copyright": "",
+    "language": "en",
+    "file": "tb.sqlite",
+    "version": "3e65bc84a414"
+  },
+  {
+    "id": "wbtctelugu",
+    "abbreviation": "wbtctelugu",
+    "name": "Telugu Bible (WBTC)",
+    "copyright": "",
+    "language": "en",
+    "file": "wbtctelugu.sqlite",
+    "version": "a32780aefbce"
+  },
+  {
+    "id": "englishcjb",
+    "abbreviation": "englishcjb",
+    "name": "The Complete Jewish Bible (1998)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishcjb.sqlite",
+    "version": "c220a7884bb9"
+  },
+  {
+    "id": "englishdby",
+    "abbreviation": "ENGLISHDBY",
+    "name": "The Darby Bible (1890)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishdby.sqlite",
+    "version": "54bbdb7649db"
+  },
+  {
+    "id": "englishdra",
+    "abbreviation": "ENGLISHDRA",
+    "name": "The Douay-Rheims American Bible (1899)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishdra.sqlite",
+    "version": "d7568f52466b"
+  },
+  {
+    "id": "englishmsg",
+    "abbreviation": "ENGLISHMSG",
+    "name": "The Message Bible (2002)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishmsg.sqlite",
+    "version": "a8daf1de9017"
+  },
+  {
+    "id": "englishnjb",
+    "abbreviation": "englishnjb",
+    "name": "The New Jerusalem Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "englishnjb.sqlite",
+    "version": "14c6dc04b632"
+  },
+  {
+    "id": "englishweb",
+    "abbreviation": "ENGLISHWEB",
+    "name": "The Webster Bible (1833)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishweb.sqlite",
+    "version": "b877a17a0697"
+  },
+  {
+    "id": "englishtmb",
+    "abbreviation": "ENGLISHTMB",
+    "name": "Third Millennium Bible (1998)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishtmb.sqlite",
+    "version": "3853f7d5fbdd"
+  },
+  {
+    "id": "englishtev",
+    "abbreviation": "ENGLISHTEV",
+    "name": "Today's English Version (Good News Bible) (1992)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishtev.sqlite",
+    "version": "aa998c887982"
+  },
+  {
+    "id": "englishtnv",
+    "abbreviation": "ENGLISHTNV",
+    "name": "Today's New International Version (2005)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishtnv.sqlite",
+    "version": "d45329ae6dcb"
+  },
+  {
+    "id": "englishtyn",
+    "abbreviation": "ENGLISHTYN",
+    "name": "Tyndale Bible (1534)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishtyn.sqlite",
+    "version": "99ce8ac4af31"
+  },
+  {
+    "id": "englishtrc",
+    "abbreviation": "ENGLISHTRC",
+    "name": "Tyndale-Rogers-Coverdale-Cranmer Bible (1537)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishtrc.sqlite",
+    "version": "0be154b15b95"
+  },
+  {
+    "id": "englishupd",
+    "abbreviation": "englishupd",
+    "name": "Updated Bible (2006)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishupd.sqlite",
+    "version": "d24f7dd1c9ea"
+  },
+  {
+    "id": "englishvw",
+    "abbreviation": "ENGLISHVW",
+    "name": "Voice In Wilderness (2006)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishvw.sqlite",
+    "version": "5826f04606eb"
+  },
+  {
+    "id": "englishwev",
+    "abbreviation": "ENGLISHWEV",
+    "name": "World English Bible",
+    "copyright": "",
+    "language": "en",
+    "file": "englishwev.sqlite",
+    "version": "2dbeae2638d6"
+  },
+  {
+    "id": "englishwyc",
+    "abbreviation": "ENGLISHWYC",
+    "name": "Wycliffe Bible (1395)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishwyc.sqlite",
+    "version": "f3add65a4b9d"
+  },
+  {
+    "id": "englishylt",
+    "abbreviation": "ENGLISHYLT",
+    "name": "Young's Literal Translation (1898)",
+    "copyright": "",
+    "language": "en",
+    "file": "englishylt.sqlite",
+    "version": "021cf5565cbf"
   }
 ]

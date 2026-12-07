@@ -20,6 +20,7 @@ to `66 …`) into `source/usfm/` and run:
 | Folder | What it is | Status |
 |---|---|---|
 | `source/<version>/` | one folder of untouched .sfm files per Bible version (LEB, NRSV, ...) | put files here |
+| `source/xml/` | XML Bibles (Zefania, OSIS, simple); each file becomes a version | put files here |
 | `data/` | print order, dates, dating notes, front matter (editable data) | ready to edit |
 | `core/` | USFM parser, data model, edition builder (one database per version) | **working** |
 | `renderers/pdf/` | `sfm_to_pdf.py`, the print-layout PDF script | **working** |

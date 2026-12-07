@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMLBIBLE biblename="WHOLEB">
+<BIBLEBOOK bnumber="1" bname="Genesis"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta GEN verse 1's text.</VERS>
+<VERS vnumber="2"> Beta GEN verse 2's text.</VERS>
+<VERS vnumber="3"> Beta GEN verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="2" bname="Exodus"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta EXO verse 1's text.</VERS>
+<VERS vnumber="2"> Beta EXO verse 2's text.</VERS>
+<VERS vnumber="3"> Beta EXO verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="3" bname="Leviticus"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta LEV verse 1's text.</VERS>
+<VERS vnumber="2"> Beta LEV verse 2's text.</VERS>
+<VERS vnumber="3"> Beta LEV verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="4" bname="Numbers"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta NUM verse 1's text.</VERS>
+<VERS vnumber="2"> Beta NUM verse 2's text.</VERS>
+<VERS vnumber="3"> Beta NUM verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="5" bname="Deuteronomy"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta DEU verse 1's text.</VERS>
+<VERS vnumber="2"> Beta DEU verse 2's text.</VERS>
+<VERS vnumber="3"> Beta DEU verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="6" bname="Joshua"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta JOS verse 1's text.</VERS>
+<VERS vnumber="2"> Beta JOS verse 2's text.</VERS>
+<VERS vnumber="3"> Beta JOS verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="7" bname="Judges"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta JDG verse 1's text.</VERS>
+<VERS vnumber="2"> Beta JDG verse 2's text.</VERS>
+<VERS vnumber="3"> Beta JDG verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="8" bname="Ruth"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta RUT verse 1's text.</VERS>
+<VERS vnumber="2"> Beta RUT verse 2's text.</VERS>
+<VERS vnumber="3"> Beta RUT verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="9" bname="1 Samuel"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta 1SA verse 1's text.</VERS>
+<VERS vnumber="2"> Beta 1SA verse 2's text.</VERS>
+<VERS vnumber="3"> Beta 1SA verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="10" bname="2 Samuel"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta 2SA verse 1's text.</VERS>
+<VERS vnumber="2"> Beta 2SA verse 2's text.</VERS>
+<VERS vnumber="3"> Beta 2SA verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="11" bname="1 Kings"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta 1KI verse 1's text.</VERS>
+<VERS vnumber="2"> Beta 1KI verse 2's text.</VERS>
+<VERS vnumber="3"> Beta 1KI verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="12" bname="2 Kings"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta 2KI verse 1's text.</VERS>
+<VERS vnumber="2"> Beta 2KI verse 2's text.</VERS>
+<VERS vnumber="3"> Beta 2KI verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="13" bname="1 Chronicles"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta 1CH verse 1's text.</VERS>
+<VERS vnumber="2"> Beta 1CH verse 2's text.</VERS>
+<VERS vnumber="3"> Beta 1CH verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="14" bname="2 Chronicles"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta 2CH verse 1's text.</VERS>
+<VERS vnumber="2"> Beta 2CH verse 2's text.</VERS>
+<VERS vnumber="3"> Beta 2CH verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="15" bname="Ezra"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta EZR verse 1's text.</VERS>
+<VERS vnumber="2"> Beta EZR verse 2's text.</VERS>
+<VERS vnumber="3"> Beta EZR verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="16" bname="Nehemiah"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta NEH verse 1's text.</VERS>
+<VERS vnumber="2"> Beta NEH verse 2's text.</VERS>
+<VERS vnumber="3"> Beta NEH verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="17" bname="Esther"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta EST verse 1's text.</VERS>
+<VERS vnumber="2"> Beta EST verse 2's text.</VERS>
+<VERS vnumber="3"> Beta EST verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="18" bname="Job"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta JOB verse 1's text.</VERS>
+<VERS vnumber="2"> Beta JOB verse 2's text.</VERS>
+<VERS vnumber="3"> Beta JOB verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="19" bname="Psalms"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta PSA verse 1's text.</VERS>
+<VERS vnumber="2"> Beta PSA verse 2's text.</VERS>
+<VERS vnumber="3"> Beta PSA verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="20" bname="Proverbs"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta PRO verse 1's text.</VERS>
+<VERS vnumber="2"> Beta PRO verse 2's text.</VERS>
+<VERS vnumber="3"> Beta PRO verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+<BIBLEBOOK bnumber="21" bname="Ecclesiastes"><CHAPTER cnumber="1">
+<VERS vnumber="1"> Beta ECC verse 1's text.</VERS>
+<VERS vnumber="2"> Beta ECC verse 2's text.</VERS>
+<VERS vnumber="3"> Beta ECC verse 3's text.</VERS>
+</CHAPTER></BIBLEBOOK>
+</XMLBIBLE>

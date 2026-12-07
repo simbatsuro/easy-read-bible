@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<XMLBIBLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" biblename="DEMOZEF">
+	<BIBLEBOOK bnumber="1" bname="Genesis">
+		<CHAPTER cnumber="1">
+			<CAPTION>The Beginning</CAPTION>
+			<VERS vnumber="1"> In the beginning God created the heaven and the earth.</VERS>
+			<VERS vnumber="2"> And the earth was <STYLE css="font-style:italic">without</STYLE> form<NOTE>Or `waste' -- see v. 1</NOTE>, and void.</VERS>
+		</CHAPTER>
+	</BIBLEBOOK>
+	<BIBLEBOOK bnumber="43" bname="John">
+		<CHAPTER cnumber="3">
+			<VERS vnumber="16"> For God so loved the world.</VERS>
+		</CHAPTER>
+	</BIBLEBOOK>
+	<BIBLEBOOK bnumber="19" bname="Psalm">
+		<CHAPTER cnumber="23">
+			<VERS vnumber="1"> The LORD is my shepherd.</VERS>
+		</CHAPTER>
+	</BIBLEBOOK>
+</XMLBIBLE>

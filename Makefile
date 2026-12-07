@@ -17,6 +17,10 @@ app-data:
 demo-db:
 	$(PY) -m core.build --all tests/fixtures/source data apps/mobile/assets/editions
 
+# Check what the importer makes of an XML Bible:  make inspect FILE="source/xml/My Bible.xml"
+inspect:
+	$(PY) -m core.inspect_xml "$(FILE)"
+
 test:
 	$(PY) -m pytest -q tests
 
@@ -27,4 +31,4 @@ docx epub html:
 clean:
 	rm -f build/*.pdf
 
-.PHONY: pdf demo app-data demo-db test docx epub html clean
+.PHONY: pdf demo app-data demo-db inspect test docx epub html clean

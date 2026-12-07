@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+ <osisText osisIDWork="MILE" osisRefWork="Bible">
+  <div type="book" osisID="Gen">
+   <chapter osisID="Gen.1" sID="Gen.1"/>
+   <p><verse sID="Gen.1.1" osisID="Gen.1.1"/>In the beginning God created the heavens and the earth.<verse eID="Gen.1.1"/>
+   <verse sID="Gen.1.2" osisID="Gen.1.2"/>The earth was <hi type="italic">formless</hi> and empty.<verse eID="Gen.1.2"/></p>
+   <chapter eID="Gen.1"/>
+  </div>
+ </osisText>
+</osis>

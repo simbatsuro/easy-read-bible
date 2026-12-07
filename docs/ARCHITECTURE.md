@@ -33,6 +33,13 @@
 5. Add renderers (docx, epub, html) and the web app; desktop wraps the web app.
    Mobile is the Flutter app in `apps/mobile/`.
 
+## Source formats
+
+USFM/SFM (`core/parser/usfm.py`) and XML (`core/importers/xmlbible.py`: Zefania and
+simple book/chapter/verse XML, OSIS) both produce the same `core.model.Book`, so the
+builder, the database and the app do not care which format a version came from.
+Add a format by writing another importer that returns `Book` objects.
+
 ## Rules of thumb
 
 - The parser emits structure only: no fonts, no page logic.
