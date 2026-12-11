@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build the macOS app and wrap it in a .dmg.  Run this ON A MAC.
 #   scripts/package_macos.sh
-# Output: build/dist/BibleReader-macos.dmg
+# Output: build/dist/EasyReadBible-macos.dmg
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -20,11 +20,11 @@ echo "Built: $APP"
 codesign --force --deep --sign - "$APP" || true
 
 mkdir -p "$ROOT/build/dist"
-OUT="$ROOT/build/dist/BibleReader-macos.dmg"
+OUT="$ROOT/build/dist/EasyReadBible-macos.dmg"
 rm -f "$OUT"
 STAGE="$(mktemp -d)"
 cp -R "$APP" "$STAGE/"
 ln -s /Applications "$STAGE/Applications"
-hdiutil create -volname "Bible Reader" -srcfolder "$STAGE" -ov -format UDZO "$OUT"
+hdiutil create -volname "Easy Read Bible" -srcfolder "$STAGE" -ov -format UDZO "$OUT"
 rm -rf "$STAGE"
 echo "Wrote $OUT"
