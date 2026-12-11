@@ -1,4 +1,4 @@
-# Flutter app (Android, macOS, Linux)
+# Easy Read Bible: Flutter app (Android, macOS, Linux)
 
 (The folder is still called `mobile`; the same code runs on the desktop too.)
 
@@ -62,6 +62,12 @@ next to `android/`):
 
     flutter create --platforms=macos,linux --project-name bible_reader --org com.example .
     rm -f test/widget_test.dart      # if it was recreated
+    cd ../.. && make branding        # shows "Easy Read Bible" as the app/window name
+
+The code's internal id stays `bible_reader` (Dart package names cannot contain
+spaces or capitals); `make branding` only sets the name people see: the Android
+app label, the macOS app name and the Linux window title. Run it again after
+re-generating a platform folder.
 
 ### macOS (on your Mac)
 
@@ -70,7 +76,7 @@ Needs Xcode (from the App Store) and CocoaPods (`brew install cocoapods`).
 
     cd apps/mobile
     flutter run -d macos                # try it
-    cd ../.. && make desktop-macos      # -> build/dist/BibleReader-macos.dmg
+    cd ../.. && make desktop-macos      # -> build/dist/EasyReadBible-macos.dmg
 
 The .dmg is unsigned. It runs on the Mac that built it. On another Mac,
 Control-click the app > Open the first time (or `xattr -dr com.apple.quarantine`
@@ -85,13 +91,13 @@ to your PATH; `snap` is not installed on elementary by default), then:
     flutter doctor
     cd apps/mobile
     flutter run -d linux                # try it
-    cd ../.. && make desktop-linux      # -> build/dist/bible-reader_0.1.0_amd64.deb
+    cd ../.. && make desktop-linux      # -> build/dist/easy-read-bible_0.1.0_amd64.deb
 
 Install the package with:
 
-    sudo apt install ./build/dist/bible-reader_0.1.0_amd64.deb
+    sudo apt install ./build/dist/easy-read-bible_0.1.0_amd64.deb
 
-It then appears in the applications menu as "Bible Reader". `libsqlite3-dev` is
+It then appears in the applications menu as "Easy Read Bible". `libsqlite3-dev` is
 only needed to *run from source*; the .deb depends on the normal runtime
 library instead. Build on elementary OS 7 (or Ubuntu 22.04) and the package also
 installs on newer releases.
