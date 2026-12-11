@@ -32,6 +32,7 @@ FIRST_BOOK = 0           # book files are numbered 00 ... 66
 LAST_BOOK = 66
 START_ON = "even"        # every book starts on an "even", "odd" or "any" page
 TOC_TITLE = "Contents"
+DOCUMENT_TITLE = "Easy Read Bible"   # shown in the PDF reader's title bar
 
 # A book file is any .sfm/.usfm whose name starts with a two-digit number,
 # e.g. "00 ENG[B]LEB2012.sfm", "01 ENG[B]LEB2012.sfm", ...
@@ -1469,6 +1470,7 @@ def convert_collection(books, output_file):
                 annotation=Link(rect=rect, target_page_index=units[entry_index]["start"] - 1),
             )
 
+        writer.add_metadata({"/Title": DOCUMENT_TITLE})
         with open(output_file, "wb") as out:
             writer.write(out)
 
