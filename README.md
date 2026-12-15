@@ -1,46 +1,100 @@
-# Bible project
+# Easy Read Bible
 
-USFM/SFM source files in, finished editions out (PDF today; DOCX, EPUB, web,
-mobile and desktop later). The USFM is the source of truth; everything else is
-generated from it.
+Easy Read Bible is a Bible reading and publishing toolkit. USFM/SFM and XML source files go in;
+a print-ready PDF and reading apps for Android, macOS and Linux come out. The
+source text is the single source of truth, and everything else is generated
+from it.
+
+> **Status: work in progress, not released.** Bible texts keep their own
+> copyright. Builds containing real text are for private testing only until the
+> licensing review described in [LICENCE.md](LICENCE.md) is done.
+
+## What it does today
+
+- **PDF edition** (`make pdf`): three-column pages with the footnotes in the
+  centre column, running headers with the first and last verse on each page,
+  every book starting on an even page, a clickable contents with bookmarks, and
+  a dating note on each book's first page.
+- **Dating and order:** books are printed in the chronological order of
+  composition from Wikipedia's "Dating the Bible", with the traditional dates
+  kept beside the scholarly ones as the counter-argument.
+- **Several Bible versions:** each USFM folder, and each whole-Bible XML file
+  (Zefania, OSIS, simple book/chapter/verse XML), becomes one version, stored as
+  its own SQLite database with a full-text search index.
+- **Reader app** (Flutter): standard Book, Chapter, Verse navigation (standard
+  or chronological book order), a version selector that keeps your place,
+  footnotes and dating panel, search, adjustable text size.
+- **Platforms:** Android works; macOS and Linux (elementary OS) share the same
+  code, with packaging scripts for a `.dmg` and a `.deb`.
+
+## Progress
+
+| Area | State |
+|---|---|
+| USFM parser (`\f` and `\ef` notes, poetry, headings, front matter) | done |
+| PDF generator (layout, footnotes, headers, contents, dating notes) | done |
+| Edition builder and per-version SQLite databases | done |
+| XML import (Zefania, OSIS, simple) | done, tested on one real file |
+| Android app v1 | done |
+| macOS and Linux apps | code written; first builds being tested |
+| Bookmarks and highlights, parallel versions, settings page | not started |
+| DOCX, EPUB and web outputs | stubs only |
+| Move the PDF script onto `core/` (one parser instead of two) | not started |
+| Linux Flatpak, signed macOS build | not started |
+| **Licensing review of each Bible text** | **to do before any release** |
 
 ## Quick start
 
+    python3 -m venv .venv && source .venv/bin/activate
     pip install -r requirements.txt
-    make demo        # builds build/demo.pdf from the dummy files in tests/fixtures
-    make test        # smoke test
 
-To build your real edition, copy your numbered `.sfm` files (`00 …`, `01 …`
-to `66 …`) into `source/usfm/` and run:
+    make demo          # PDF from the dummy files -> build/demo.pdf
+    make test          # tests
 
-    make pdf         # -> build/bible.pdf
+To use your own texts, put them under `source/` (one folder per USFM version;
+XML files can all go in `source/xml/`), then:
+
+    make pdf           # PDF -> build/bible.pdf (from source/usfm)
+    make app-data      # build every version into the app's assets
+    make inspect FILE="source/xml/My Bible.xml"   # check an XML file first
+
+The app: see [apps/mobile/README.md](apps/mobile/README.md). In short, from
+`apps/mobile` run `flutter pub get`, then `flutter run -d <android|macos|linux>`.
+Desktop packages: `make desktop-macos` (on a Mac) and `make desktop-linux` (on
+Linux).
 
 ## Where things live
 
-| Folder | What it is | Status |
-|---|---|---|
-| `source/<version>/` | one folder of untouched .sfm files per Bible version (LEB, NRSV, ...) | put files here |
-| `source/xml/` | XML Bibles (Zefania, OSIS, simple); each file becomes a version | put files here |
-| `data/` | print order, dates, dating notes, front matter (editable data) | ready to edit |
-| `core/` | USFM parser, data model, edition builder (one database per version) | **working** |
-| `renderers/pdf/` | `sfm_to_pdf.py`, the print-layout PDF script | **working** |
-| `renderers/docx`, `epub`, `html` | other output formats | stubs |
-| `apps/mobile/` | Flutter app (Android, macOS, Linux) over the edition databases | **v1 written, see its README** |
-| `scripts/` | `package_macos.sh` (.dmg), `package_linux_deb.sh` (.deb) | **written; run on each OS** |
-| `apps/web` | a web app | placeholder (`apps/desktop` is unused: desktop is in `apps/mobile`) |
-| `tests/` | dummy fixtures and tests | working |
-| `docs/ARCHITECTURE.md` | how it fits together and the migration plan | read this |
+| Folder | What it is |
+|---|---|
+| `source/<version>/` | untouched .sfm/.usfm files, one folder per version |
+| `source/xml/` | XML Bibles; each whole-Bible file is its own version |
+| `data/` | print order, dates, dating notes, front matter (editable data) |
+| `core/` | parser, XML importers, data model, edition builder |
+| `renderers/pdf/` | `sfm_to_pdf.py`, the print-layout PDF script |
+| `renderers/docx`, `epub`, `html` | other output formats (stubs) |
+| `apps/mobile/` | the Flutter app for Android, macOS and Linux |
+| `apps/web`, `apps/desktop` | placeholders (desktop is built from `apps/mobile`) |
+| `scripts/` | `package_macos.sh` (.dmg) and `package_linux_deb.sh` (.deb) |
+| `tests/` | dummy fixtures and tests |
+| `docs/ARCHITECTURE.md` | how it fits together and the migration plan |
 
-## Important
+## Things to know
 
-`renderers/pdf/sfm_to_pdf.py` still parses the USFM itself and carries its own
-copy of the order and dating tables, so the PDF and the app currently use two
-parsers. They agree on the fixtures, but when you fix a markup bug, fix it in
-both until the PDF renderer is moved onto `core/` (docs/ARCHITECTURE.md, step 4).
-The files in `data/` are what `core/build.py` (and so the app) reads.
+- The PDF script (`renderers/pdf/sfm_to_pdf.py`) still has its own USFM parser
+  and its own copy of the order and dating tables, while the app uses `core/`.
+  When you fix a markup bug, fix it in both until the PDF renderer is moved onto
+  `core/` (see `docs/ARCHITECTURE.md`). The app and its databases read `data/`.
+- XML Bibles carry no paragraph information, so each verse is shown on its own
+  line by default; set `layout: flow` in the version's `.yaml` to run them
+  together. See `source/xml/README.md`.
+- Each full version adds roughly 12 MB to the app before compression.
+- Desktop builds must be made on their own OS (Flutter cannot cross-compile
+  them).
 
-## Quick start for the app
+## Licence
 
-    make demo-db                      # two dummy versions into apps/mobile/assets/editions
-    make app-data                     # your real versions from source/*/
-    cd apps/mobile && cat README.md   # Flutter steps
+See [LICENCE.md](LICENCE.md). In short: the code is all rights reserved for now,
+the dating notes credit Wikipedia (CC BY-SA), the demo data is made-up text, and
+each Bible translation stays with its own copyright holder, to be reviewed before
+any release.

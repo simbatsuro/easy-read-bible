@@ -1,4 +1,4 @@
-# Architecture
+# Easy Read Bible: architecture
 
     source/usfm  ->  core (parse, model, build)  ->  build/edition.json|sqlite
                                                         |-> renderers/pdf   -> bible.pdf

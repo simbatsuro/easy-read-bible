@@ -42,7 +42,7 @@ class _BibleAppState extends State<BibleApp> {
   late final Future<AppState> _boot = AppState.load();
 
   Widget _shell(Widget home) => MaterialApp(
-        title: 'Bible',
+        title: 'Easy Read Bible',
         debugShowCheckedModeBanner: false,
         scrollBehavior: const _AppScrollBehavior(),
         theme: ThemeData(colorSchemeSeed: Colors.brown, useMaterial3: true),
@@ -70,8 +70,19 @@ class _BibleAppState extends State<BibleApp> {
           ));
         }
         if (!snapshot.hasData) {
-          return _shell(
-              const Scaffold(body: Center(child: CircularProgressIndicator())));
+          return _shell(const Scaffold(
+            body: Center(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text('Easy Read Bible',
+                      style: TextStyle(fontSize: 22, fontWeight: FontWeight.w600)),
+                  SizedBox(height: 16),
+                  CircularProgressIndicator(),
+                ],
+              ),
+            ),
+          ));
         }
         // The provider sits above MaterialApp so every pushed route can see it.
         return ChangeNotifierProvider<AppState>.value(

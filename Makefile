@@ -24,6 +24,10 @@ desktop-macos:
 desktop-linux:
 	scripts/package_linux_deb.sh
 
+# Set the visible app name ("Easy Read Bible") in the generated platform folders.
+branding:
+	scripts/apply_branding.sh
+
 # Check what the importer makes of an XML Bible:  make inspect FILE="source/xml/My Bible.xml"
 inspect:
 	$(PY) -m core.inspect_xml "$(FILE)"
@@ -38,4 +42,4 @@ docx epub html:
 clean:
 	rm -f build/*.pdf
 
-.PHONY: pdf demo app-data demo-db inspect desktop-macos desktop-linux test docx epub html clean
+.PHONY: pdf demo app-data demo-db inspect desktop-macos desktop-linux branding test docx epub html clean
