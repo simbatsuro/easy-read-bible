@@ -15,10 +15,13 @@ import 'widgets/verse_text.dart';
 /// On a desktop: Left/Right arrows change chapter, Ctrl/Cmd+F opens Search, the
 /// chapter is kept to a readable width, and the app bar has previous/next buttons.
 class ReadScreen extends StatelessWidget {
-  const ReadScreen({super.key, this.onSearch});
+  const ReadScreen({super.key, this.onSearch, this.onSettings});
 
   /// Switches the shell to the Search tab (Ctrl/Cmd+F).
   final VoidCallback? onSearch;
+
+  /// Switches the shell to the Settings tab (to choose favourite versions).
+  final VoidCallback? onSettings;
 
   Future<void> _openSheet(BuildContext context, AppState s,
       {int tab = 0, String? highlight}) async {
@@ -89,16 +92,24 @@ class ReadScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(width: 8),
-            FilledButton.tonal(
-              style:
-                  FilledButton.styleFrom(visualDensity: VisualDensity.compact),
-              onPressed: () => showEditionSheet(context),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(s.edition.abbreviation),
-                  const Icon(Icons.arrow_drop_down, size: 20),
-                ],
+            Flexible(
+              child: Tooltip(
+                message: s.edition.name,
+                child: FilledButton.tonal(
+                  style: FilledButton.styleFrom(
+                      visualDensity: VisualDensity.compact),
+                  onPressed: () =>
+                      showEditionSheet(context, onManage: onSettings),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Flexible(
+                          child: Text(s.edition.name,
+                              overflow: TextOverflow.ellipsis)),
+                      const Icon(Icons.arrow_drop_down, size: 20),
+                    ],
+                  ),
+                ),
               ),
             ),
           ],
@@ -414,11 +425,15 @@ class _ChapterViewState extends State<ChapterView> {
         flush();
         if (!widget.book.isPreface) children.add(_footer());
 
-        return SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(20, 12, 20, 40),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: children,
+        // SelectionArea: drag (mouse) or long-press (touch) to select text,
+        // then Copy from the menu or Ctrl/Cmd+C.
+        return SelectionArea(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.fromLTRB(20, 12, 20, 40),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: children,
+            ),
           ),
         );
       },

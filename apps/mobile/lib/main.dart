@@ -17,15 +17,15 @@ void main() {
   runApp(const BibleApp());
 }
 
-/// Lets a mouse or trackpad drag the chapter pager and scroll views, as a
-/// finger would on a phone.
+/// Lets a trackpad or stylus drag the chapter pager and scroll views, as a
+/// finger would on a phone. A mouse drag is left to text selection; with a
+/// mouse, change chapter with the arrow keys or the app bar buttons.
 class _AppScrollBehavior extends MaterialScrollBehavior {
   const _AppScrollBehavior();
 
   @override
   Set<PointerDeviceKind> get dragDevices => {
         PointerDeviceKind.touch,
-        PointerDeviceKind.mouse,
         PointerDeviceKind.stylus,
         PointerDeviceKind.trackpad,
       };

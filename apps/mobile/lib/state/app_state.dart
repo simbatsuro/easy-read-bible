@@ -33,7 +33,24 @@ class AppState extends ChangeNotifier {
   double fontScale = 1.0;
   BookOrder order = BookOrder.canonical;
 
+  /// Versions starred in Settings; only these appear in the reader's version menu.
+  Set<String> favourites = {};
+
   List<EditionMeta> get editions => _store.editions;
+
+  /// The reader's version menu: the starred versions in list order, plus the
+  /// one being read (so it never disappears from the menu while in use).
+  List<EditionMeta> get menuEditions => editions
+      .where((e) => favourites.contains(e.id) || e.id == edition.id)
+      .toList();
+
+  bool isFavourite(EditionMeta e) => favourites.contains(e.id);
+
+  void toggleFavourite(EditionMeta e) {
+    if (!favourites.remove(e.id)) favourites.add(e.id);
+    _prefs.setStringList('favouriteEditions', favourites.toList());
+    notifyListeners();
+  }
 
   BookInfo? get book {
     for (final b in books) {
@@ -52,6 +69,10 @@ class AppState extends ChangeNotifier {
         orElse: () => editions.first);
     await _openEdition(
         meta, _prefs.getString('bookCode'), _prefs.getInt('chapter') ?? 1);
+    final known = editions.map((e) => e.id).toSet();
+    favourites = (_prefs.getStringList('favouriteEditions') ?? [meta.id])
+        .where(known.contains)
+        .toSet();
   }
 
   Future<void> _openEdition(

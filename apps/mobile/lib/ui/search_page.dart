@@ -88,7 +88,7 @@ class _SearchPageState extends State<SearchPage> {
             onChanged: _onChanged,
             onSubmitted: _run,
             decoration: InputDecoration(
-              hintText: 'Search ${context.watch<AppState>().edition.abbreviation}',
+              hintText: 'Search ${context.watch<AppState>().edition.name}',
               prefixIcon: const Icon(Icons.search),
               border: const OutlineInputBorder(),
               suffixIcon: _controller.text.isEmpty

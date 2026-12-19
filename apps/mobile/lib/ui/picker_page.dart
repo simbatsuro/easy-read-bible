@@ -44,7 +44,7 @@ class _PickerPageState extends State<PickerPage>
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('Go to  ·  ${s.edition.abbreviation}'),
+        title: Text('Go to  ·  ${s.edition.name}', overflow: TextOverflow.ellipsis),
         bottom: TabBar(
           controller: _tabs,
           tabs: const [Tab(text: 'Book'), Tab(text: 'Chapter'), Tab(text: 'Verse')],
